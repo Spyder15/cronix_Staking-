@@ -1,0 +1,58 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime/process files
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules
+
+# Build outputs
+dist
+dist-ssr
+build
+coverage
+*.tsbuildinfo
+
+# Caches
+.cache
+.eslintcache
+.parcel-cache
+.vite
+.turbo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local overrides
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.vscode/settings.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Package manager artifacts
+.npm/
+.pnpm-store/
+
+# Deployment platform files
+.vercel
+.netlify
